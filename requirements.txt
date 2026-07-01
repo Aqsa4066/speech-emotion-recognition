@@ -1,0 +1,8 @@
+librosa
+soundfile
+numpy
+pandas
+scikit-learn
+fastapi
+uvicorn
+pydantic

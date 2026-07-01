@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Python caching
+__pycache__/
+*.pyc
+
+# Heavy Datasets (Never commit raw audio or extracted local matrices)
+data/raw/
+data/processed/
+
+# System files
+.DS_Store
+Thumbs.db
